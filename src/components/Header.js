@@ -1,3 +1,6 @@
+import About from './About';
+import { Link } from 'react-router-dom';
+
 const Header = () => {
   return (
     <div className="header">
@@ -9,8 +12,12 @@ const Header = () => {
       </div>
       <div className="nav-items">
         <ul>
-          <li>Home</li>
-          <li>About Us</li>
+          <li>
+            <Link to="/">Home</Link>
+          </li>
+          <li>
+            <Link to="/about">About us</Link>
+          </li>
           <li> Contact Us</li>
           <li>Cart</li>
         </ul>
